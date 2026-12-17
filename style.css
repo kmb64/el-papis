@@ -153,18 +153,13 @@ a { color: inherit; }
   border-top: 1px solid #2a2a2a;
 }
 
-.visit {
-  display: grid;
-  gap: 2.5rem;
-  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
-}
-.visit h3 {
-  font-size: .8rem;
-  letter-spacing: .2em;
-  text-transform: uppercase;
+.social {
   color: var(--fg);
-  margin-bottom: .5rem;
+  font-size: 1.15rem;
+  text-decoration: underline;
+  text-underline-offset: .3em;
 }
+.social:hover { color: var(--accent); }
 
 .footer {
   padding: 2rem 1.5rem;

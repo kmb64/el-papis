@@ -7,10 +7,7 @@ const translations = {
     menuTitle: "Menu",
     item1: "Birria beef short rib",
     item2: "Papis special prawns",
-    visitTitle: "Visit",
-    findUs: "Find us",
-    hours: "Hours",
-    sayHola: "Say hola",
+    followTitle: "Follow us",
     description: "El Papis — handpressed tacos specialising in fish, chicken, beef, prawns and pork.",
   },
   es: {
@@ -21,10 +18,7 @@ const translations = {
     menuTitle: "Menú",
     item1: "Birria de costilla de res",
     item2: "Camarones especiales de Papis",
-    visitTitle: "Visítanos",
-    findUs: "Dónde estamos",
-    hours: "Horario",
-    sayHola: "Di hola",
+    followTitle: "Síguenos",
     description: "El Papis — tacos prensados a mano, especializados en pescado, pollo, res, camarones y cerdo.",
   },
 };
