@@ -1,0 +1,13 @@
+{
+  "name": "el-papis",
+  "version": "1.0.0",
+  "private": true,
+  "description": "El Papis one-page site",
+  "scripts": {
+    "dev": "npx --yes serve .",
+    "qr": "node scripts/make-qr.mjs"
+  },
+  "devDependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Papis</title>
+  <meta name="description" content="El Papis — TODO: one-line description.">
+  <meta name="theme-color" content="#111">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <video class="hero__video" src="assets/hero.mp4"
+           autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+    <div class="hero__shade"></div>
+    <div class="hero__content">
+      <h1 class="hero__title">El Papis</h1>
+      <p class="hero__tagline">TODO: tagline goes here</p>
+      <a class="btn" href="#menu">View menu</a>
+    </div>
+    <a class="hero__scroll" href="#about" aria-label="Scroll down">&darr;</a>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>TODO: a short paragraph about El Papis — the food, the vibe, the story.</p>
+    </section>
+
+    <section id="menu" class="section section--alt">
+      <h2>Menu</h2>
+      <p>Menu coming soon.</p>
+    </section>
+
+    <section id="visit" class="section">
+      <h2>Visit</h2>
+      <div class="visit">
+        <div>
+          <h3>Find us</h3>
+          <p>TODO: street address<br>Suburb STATE 0000</p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <p>TODO: opening hours</p>
+        </div>
+        <div>
+          <h3>Say hola</h3>
+          <p>
+            <a href="tel:">TODO: phone</a><br>
+            <a href="mailto:">TODO: email</a><br>
+            <a href="#">TODO: @instagram</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> El Papis</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
