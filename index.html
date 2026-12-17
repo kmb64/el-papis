@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>El Papis</title>
-  <meta name="description" content="El Papis — TODO: one-line description.">
+  <meta name="description" content="El Papis — handpressed tacos specialising in fish, chicken, beef, prawns and pork.">
   <meta name="theme-color" content="#111">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,42 +13,48 @@
 </head>
 <body>
 
+  <div class="lang" role="group" aria-label="Language / Idioma">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-lang="es" aria-pressed="false">ES</button>
+  </div>
+
   <header class="hero">
     <video class="hero__video" src="assets/hero.mp4"
            autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
     <div class="hero__shade"></div>
     <div class="hero__content">
       <h1 class="hero__title">El Papis</h1>
-      <p class="hero__tagline">TODO: tagline goes here</p>
-      <a class="btn" href="#menu">View menu</a>
+      <p class="hero__tagline" data-i18n="tagline">We fu*cking love tacos</p>
+      <a class="btn" href="#menu" data-i18n="viewMenu">View menu</a>
     </div>
     <a class="hero__scroll" href="#about" aria-label="Scroll down">&darr;</a>
   </header>
 
   <main>
     <section id="about" class="section">
-      <h2>About</h2>
-      <p>TODO: a short paragraph about El Papis — the food, the vibe, the story.</p>
+      <h2 data-i18n="aboutTitle">About</h2>
+      <p data-i18n="aboutText">Handpressed tacos specialising in fish, chicken, beef, prawns and pork.</p>
     </section>
 
     <section id="menu" class="section section--alt">
-      <h2>Menu</h2>
-      <p>Menu coming soon.</p>
+      <h2 data-i18n="menuTitle">Menu</h2>
+      <p data-i18n="menuSoon">Menu coming soon.</p>
     </section>
 
     <section id="visit" class="section">
-      <h2>Visit</h2>
+      <h2 data-i18n="visitTitle">Visit</h2>
       <div class="visit">
         <div>
-          <h3>Find us</h3>
+          <h3 data-i18n="findUs">Find us</h3>
           <p>TODO: street address<br>Suburb STATE 0000</p>
         </div>
         <div>
-          <h3>Hours</h3>
+          <h3 data-i18n="hours">Hours</h3>
           <p>TODO: opening hours</p>
         </div>
         <div>
-          <h3>Say hola</h3>
+          <h3 data-i18n="sayHola">Say hola</h3>
           <p>
             <a href="tel:">TODO: phone</a><br>
             <a href="mailto:">TODO: email</a><br>
@@ -63,6 +69,6 @@
     <p>&copy; <span id="year">2026</span> El Papis</p>
   </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="app.js"></script>
 </body>
 </html>
